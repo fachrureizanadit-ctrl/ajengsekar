@@ -1,0 +1,3098 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Sekar ♡</title>
+
+
+    <style>
+
+        /* =====================================================
+           COLOR
+        ===================================================== */
+
+        :root {
+
+            --pink-dark: #b84f78;
+            --pink: #df7fa1;
+            --pink-light: #f8cbd9;
+            --pink-soft: #fde8ef;
+            --pink-pale: #fff5f8;
+
+            --text: #604751;
+            --text-light: #8a6d79;
+
+            --white: #ffffff;
+
+        }
+
+
+        /* =====================================================
+           BASIC
+        ===================================================== */
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+            scroll-behavior: smooth;
+
+        }
+
+
+        body {
+
+            font-family:
+                "Trebuchet MS",
+                Arial,
+                sans-serif;
+
+            color:
+                var(--text);
+
+            line-height: 1.7;
+
+
+            /*
+            ==================================================
+            BACKGROUND
+
+            Masukkan foto background.jpg
+            ke folder yang sama dengan index.html
+            ==================================================
+            */
+
+            background:
+
+                linear-gradient(
+                    rgba(255, 226, 237, 0.72),
+                    rgba(255, 242, 247, 0.72)
+                ),
+
+                url("backgroundajeng.jpeg");
+
+            background-size: cover;
+
+            background-position: center;
+
+            background-attachment: fixed;
+
+            background-repeat: no-repeat;
+
+        }
+
+
+        /* =====================================================
+           NAVBAR
+        ===================================================== */
+
+        .navbar {
+
+            position: fixed;
+
+            top: 20px;
+
+            left: 50%;
+
+            transform:
+                translateX(-50%);
+
+            width:
+                calc(100% - 50px);
+
+            max-width: 1050px;
+
+            z-index: 1000;
+
+            background:
+                rgba(255,255,255,0.84);
+
+            backdrop-filter:
+                blur(15px);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.8);
+
+            border-radius: 50px;
+
+            box-shadow:
+                0 10px 35px
+                rgba(184,79,120,0.15);
+
+        }
+
+
+        .nav-inner {
+
+            display: flex;
+
+            justify-content:
+                space-between;
+
+            align-items: center;
+
+            padding:
+                13px 22px;
+
+        }
+
+
+        .brand {
+
+            color:
+                var(--pink-dark);
+
+            font-size:
+                21px;
+
+            font-weight:
+                bold;
+
+        }
+
+
+        .brand span {
+
+            color:
+                var(--pink);
+
+        }
+
+
+        .menu {
+
+            display: flex;
+
+            gap: 22px;
+
+            list-style: none;
+
+        }
+
+
+        .menu a {
+
+            text-decoration: none;
+
+            color:
+                var(--text-light);
+
+            font-size:
+                13px;
+
+            transition:
+                0.3s;
+
+        }
+
+
+        .menu a:hover {
+
+            color:
+                var(--pink-dark);
+
+        }
+
+
+        /* =====================================================
+           GENERAL
+        ===================================================== */
+
+        .section {
+
+            padding:
+                110px 25px;
+
+        }
+
+
+        .container {
+
+            width:
+                100%;
+
+            max-width:
+                1050px;
+
+            margin:
+                auto;
+
+        }
+
+
+        .label {
+
+            display:
+                inline-block;
+
+            padding:
+                5px 14px;
+
+            border-radius:
+                30px;
+
+            background:
+                var(--pink-light);
+
+            color:
+                var(--pink-dark);
+
+            font-size:
+                12px;
+
+            font-weight:
+                bold;
+
+            letter-spacing:
+                1px;
+
+            margin-bottom:
+                12px;
+
+        }
+
+
+        .title {
+
+            font-size:
+                42px;
+
+            line-height:
+                1.2;
+
+            color:
+                var(--pink-dark);
+
+            margin-bottom:
+                12px;
+
+        }
+
+
+        .description {
+
+            color:
+                var(--text-light);
+
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+
+            min-height:
+                100vh;
+
+            padding:
+                150px 25px 80px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+        }
+
+
+        .hero-grid {
+
+            width:
+                100%;
+
+            max-width:
+                1100px;
+
+            margin:
+                auto;
+
+            display:
+                grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap:
+                70px;
+
+            align-items:
+                center;
+
+        }
+
+
+        .hero-content {
+
+            position:
+                relative;
+
+        }
+
+
+        .hero-content::before {
+
+            content:
+                "♡";
+
+            position:
+                absolute;
+
+            top:
+                -80px;
+
+            left:
+                -30px;
+
+            font-size:
+                90px;
+
+            color:
+                rgba(223,127,161,0.18);
+
+        }
+
+
+        .hello {
+
+            font-size:
+                16px;
+
+            color:
+                var(--pink-dark);
+
+            font-weight:
+                bold;
+
+            letter-spacing:
+                2px;
+
+        }
+
+
+        .hero h1 {
+
+            font-size:
+                78px;
+
+            line-height:
+                0.95;
+
+            margin:
+                10px 0 20px;
+
+            color:
+                #6b4655;
+
+        }
+
+
+        .hero h1 span {
+
+            color:
+                var(--pink);
+
+        }
+
+
+        .hero-intro {
+
+            font-size:
+                20px;
+
+            color:
+                var(--text-light);
+
+            margin-bottom:
+                15px;
+
+        }
+
+
+        .hero-text {
+
+            max-width:
+                570px;
+
+            color:
+                var(--text-light);
+
+            margin-bottom:
+                25px;
+
+        }
+
+
+        .hero-buttons {
+
+            display:
+                flex;
+
+            gap:
+                12px;
+
+            flex-wrap:
+                wrap;
+
+        }
+
+
+        .button {
+
+            display:
+                inline-block;
+
+            text-decoration:
+                none;
+
+            padding:
+                12px 22px;
+
+            border-radius:
+                30px;
+
+            transition:
+                0.3s;
+
+            font-size:
+                14px;
+
+        }
+
+
+        .button-pink {
+
+            background:
+                var(--pink);
+
+            color:
+                white;
+
+            box-shadow:
+                0 8px 20px
+                rgba(184,79,120,0.20);
+
+        }
+
+
+        .button-pink:hover {
+
+            transform:
+                translateY(-4px);
+
+            background:
+                var(--pink-dark);
+
+        }
+
+
+        .button-white {
+
+            background:
+                rgba(255,255,255,0.8);
+
+            border:
+                1px solid
+                var(--pink-light);
+
+            color:
+                var(--pink-dark);
+
+        }
+
+
+        .button-white:hover {
+
+            transform:
+                translateY(-4px);
+
+            background:
+                white;
+
+        }
+
+
+        /* =====================================================
+           HERO PHOTO
+        ===================================================== */
+
+        .hero-visual {
+
+            position:
+                relative;
+
+            min-height:
+                520px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+        }
+
+
+        .pink-circle {
+
+            position:
+                absolute;
+
+            width:
+                390px;
+
+            height:
+                390px;
+
+            background:
+                var(--pink-light);
+
+            border-radius:
+                50%;
+
+        }
+
+
+        .photo-frame {
+
+            width:
+                310px;
+
+            height:
+                400px;
+
+            background:
+                white;
+
+            padding:
+                12px;
+
+            transform:
+                rotate(4deg);
+
+            box-shadow:
+                0 25px 50px
+                rgba(110,60,80,0.18);
+
+            z-index:
+                2;
+
+        }
+
+
+        .photo-frame img {
+
+            width:
+                100%;
+
+            height:
+                100%;
+
+            object-fit:
+                cover;
+
+        }
+
+
+        .sticker {
+
+            position:
+                absolute;
+
+            z-index:
+                4;
+
+            background:
+                white;
+
+            padding:
+                10px 16px;
+
+            border-radius:
+                20px;
+
+            color:
+                var(--pink-dark);
+
+            font-size:
+                13px;
+
+            box-shadow:
+                0 8px 20px
+                rgba(110,60,80,0.12);
+
+        }
+
+
+        .sticker-one {
+
+            top:
+                65px;
+
+            right:
+                25px;
+
+            transform:
+                rotate(8deg);
+
+        }
+
+
+        .sticker-two {
+
+            bottom:
+                65px;
+
+            left:
+                30px;
+
+            transform:
+                rotate(-7deg);
+
+        }
+
+
+        /* =====================================================
+           ABOUT
+        ===================================================== */
+
+        .about-wrapper {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                0.8fr 1.2fr;
+
+            gap:
+                30px;
+
+            align-items:
+                stretch;
+
+        }
+
+
+        .about-side {
+
+            padding:
+                35px;
+
+            background:
+                var(--pink-dark);
+
+            color:
+                white;
+
+            border-radius:
+                30px 10px 30px 10px;
+
+            transform:
+                rotate(-2deg);
+
+            box-shadow:
+                0 15px 35px
+                rgba(184,79,120,0.20);
+
+        }
+
+
+        .about-side h3 {
+
+            font-size:
+                28px;
+
+            margin-bottom:
+                15px;
+
+        }
+
+
+        .about-side p {
+
+            color:
+                #fff0f5;
+
+        }
+
+
+        .about-main {
+
+            padding:
+                35px;
+
+            background:
+                rgba(255,255,255,0.83);
+
+            backdrop-filter:
+                blur(10px);
+
+            border-radius:
+                10px 30px 10px 30px;
+
+            border:
+                1px solid white;
+
+            box-shadow:
+                0 15px 35px
+                rgba(184,79,120,0.10);
+
+        }
+
+
+        .about-main p {
+
+            margin-bottom:
+                16px;
+
+            color:
+                var(--text-light);
+
+        }
+
+
+        /* =====================================================
+           MINI CARDS
+        ===================================================== */
+
+        .mini-grid {
+
+            margin-top:
+                25px;
+
+            display:
+                grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap:
+                14px;
+
+        }
+
+
+        .mini-card {
+
+            padding:
+                18px;
+
+            background:
+                var(--pink-pale);
+
+            border:
+                1px solid
+                var(--pink-light);
+
+            border-radius:
+                18px;
+
+            transition:
+                0.3s;
+
+        }
+
+
+        .mini-card:hover {
+
+            transform:
+                translateY(-5px);
+
+            box-shadow:
+                0 10px 25px
+                rgba(184,79,120,0.10);
+
+        }
+
+
+        .mini-card h4 {
+
+            color:
+                var(--pink-dark);
+
+            margin-bottom:
+                4px;
+
+        }
+
+
+        .mini-card p {
+
+            font-size:
+                13px;
+
+            margin:
+                0;
+
+        }
+
+
+        /* =====================================================
+           SKILLS
+        ===================================================== */
+
+        .skills-intro {
+
+            text-align:
+                center;
+
+            max-width:
+                650px;
+
+            margin:
+                0 auto 45px;
+
+        }
+
+
+        .skills {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                repeat(3,1fr);
+
+            gap:
+                18px;
+
+        }
+
+
+        .skill {
+
+            background:
+                rgba(255,255,255,0.84);
+
+            backdrop-filter:
+                blur(8px);
+
+            border-radius:
+                22px;
+
+            padding:
+                27px;
+
+            border:
+                1px solid white;
+
+            box-shadow:
+                0 12px 30px
+                rgba(184,79,120,0.08);
+
+            transition:
+                0.3s;
+
+        }
+
+
+        .skill:nth-child(even) {
+
+            transform:
+                translateY(18px);
+
+        }
+
+
+        .skill:hover {
+
+            transform:
+                translateY(-5px);
+
+        }
+
+
+        .skill-icon {
+
+            width:
+                48px;
+
+            height:
+                48px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            border-radius:
+                15px;
+
+            background:
+                var(--pink-light);
+
+            font-size:
+                23px;
+
+            margin-bottom:
+                14px;
+
+        }
+
+
+        .skill h3 {
+
+            font-size:
+                18px;
+
+            color:
+                var(--pink-dark);
+
+            margin-bottom:
+                8px;
+
+        }
+
+
+        .skill p {
+
+            font-size:
+                13px;
+
+            color:
+                var(--text-light);
+
+        }
+
+
+        /* =====================================================
+           MINDSET
+        ===================================================== */
+
+        .mindset {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                0.75fr 1.25fr;
+
+            gap:
+                35px;
+
+            align-items:
+                center;
+
+        }
+
+
+        .mindset-title {
+
+            font-size:
+                55px;
+
+            line-height:
+                1.05;
+
+            color:
+                var(--pink-dark);
+
+        }
+
+
+        .mindset-title span {
+
+            color:
+                var(--pink);
+
+        }
+
+
+        .mindset-card {
+
+            padding:
+                40px;
+
+            background:
+                rgba(255,255,255,0.86);
+
+            backdrop-filter:
+                blur(10px);
+
+            border-radius:
+                40px 10px 40px 10px;
+
+            border:
+                2px dashed
+                var(--pink-light);
+
+            box-shadow:
+                0 15px 35px
+                rgba(184,79,120,0.08);
+
+        }
+
+
+        .mindset-card p {
+
+            color:
+                var(--text-light);
+
+            margin-bottom:
+                12px;
+
+        }
+
+
+        .mindset-quote {
+
+            color:
+                var(--pink-dark);
+
+            font-size:
+                25px;
+
+            font-weight:
+                bold;
+
+            margin-bottom:
+                20px;
+
+        }
+
+
+        /* =====================================================
+           JOURNEY
+        ===================================================== */
+
+        .journey {
+
+            max-width:
+                800px;
+
+            margin:
+                auto;
+
+            position:
+                relative;
+
+        }
+
+
+        .journey::before {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            left:
+                22px;
+
+            top:
+                0;
+
+            bottom:
+                0;
+
+            width:
+                3px;
+
+            background:
+                var(--pink-light);
+
+        }
+
+
+        .journey-item {
+
+            position:
+                relative;
+
+            padding-left:
+                70px;
+
+            margin-bottom:
+                35px;
+
+        }
+
+
+        .journey-dot {
+
+            position:
+                absolute;
+
+            left:
+                9px;
+
+            top:
+                5px;
+
+            width:
+                28px;
+
+            height:
+                28px;
+
+            border-radius:
+                50%;
+
+            background:
+                var(--pink);
+
+            border:
+                6px solid
+                var(--pink-soft);
+
+            z-index:
+                2;
+
+        }
+
+
+        .journey-card {
+
+            background:
+                rgba(255,255,255,0.84);
+
+            backdrop-filter:
+                blur(10px);
+
+            padding:
+                27px;
+
+            border-radius:
+                20px;
+
+            border:
+                1px solid white;
+
+            box-shadow:
+                0 12px 28px
+                rgba(184,79,120,0.08);
+
+        }
+
+
+        .journey-card h3 {
+
+            color:
+                var(--pink-dark);
+
+            margin-bottom:
+                8px;
+
+        }
+
+
+        .journey-card p {
+
+            color:
+                var(--text-light);
+
+        }
+
+
+        /* =====================================================
+           GALLERY
+        ===================================================== */
+
+        .gallery-intro {
+
+            text-align:
+                center;
+
+            max-width:
+                600px;
+
+            margin:
+                0 auto 45px;
+
+        }
+
+
+        .gallery {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                repeat(3,1fr);
+
+            gap:
+                30px;
+
+            align-items:
+                start;
+
+        }
+
+
+        .polaroid {
+
+            background:
+                white;
+
+            padding:
+                12px 12px 25px;
+
+            box-shadow:
+                0 15px 35px
+                rgba(100,60,75,0.15);
+
+            transition:
+                0.4s;
+
+        }
+
+
+        .polaroid:nth-child(1) {
+
+            transform:
+                rotate(-4deg);
+
+        }
+
+
+        .polaroid:nth-child(2) {
+
+            transform:
+                rotate(2deg);
+
+            margin-top:
+                25px;
+
+        }
+
+
+        .polaroid:nth-child(3) {
+
+            transform:
+                rotate(-2deg);
+
+        }
+
+
+        .polaroid:hover {
+
+            transform:
+                translateY(-10px)
+                rotate(0deg);
+
+        }
+
+
+        .polaroid img {
+
+            width:
+                100%;
+
+            height:
+                300px;
+
+            object-fit:
+                cover;
+
+            display:
+                block;
+
+        }
+
+
+        .caption {
+
+            text-align:
+                center;
+
+            padding-top:
+                13px;
+
+            font-size:
+                13px;
+
+            color:
+                var(--pink-dark);
+
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ===================================================== */
+
+        .contact {
+
+            padding:
+                30px 25px 100px;
+
+        }
+
+
+        .contact-box {
+
+            max-width:
+                850px;
+
+            margin:
+                auto;
+
+            padding:
+                50px 35px;
+
+            text-align:
+                center;
+
+            background:
+                rgba(255,255,255,0.88);
+
+            backdrop-filter:
+                blur(12px);
+
+            border:
+                1px solid white;
+
+            border-radius:
+                30px;
+
+            box-shadow:
+                0 15px 40px
+                rgba(184,79,120,0.12);
+
+        }
+
+
+        .contact-label {
+
+            display:
+                inline-block;
+
+            padding:
+                5px 15px;
+
+            background:
+                var(--pink-light);
+
+            color:
+                var(--pink-dark);
+
+            border-radius:
+                30px;
+
+            font-size:
+                12px;
+
+            font-weight:
+                bold;
+
+            letter-spacing:
+                1px;
+
+        }
+
+
+        .contact-box h2 {
+
+            font-size:
+                38px;
+
+            color:
+                var(--pink-dark);
+
+            margin:
+                12px 0;
+
+        }
+
+
+        .contact-box p {
+
+            color:
+                var(--text-light);
+
+            max-width:
+                500px;
+
+            margin:
+                0 auto 30px;
+
+        }
+
+
+        .contact-buttons {
+
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            gap:
+                18px;
+
+            flex-wrap:
+                wrap;
+
+        }
+
+
+        .contact-button {
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            gap:
+                12px;
+
+            min-width:
+                230px;
+
+            padding:
+                15px 20px;
+
+            text-decoration:
+                none;
+
+            color:
+                var(--text);
+
+            background:
+                var(--pink-pale);
+
+            border:
+                1px solid
+                var(--pink-light);
+
+            border-radius:
+                18px;
+
+            text-align:
+                left;
+
+            transition:
+                0.3s;
+
+        }
+
+
+        .contact-button:hover {
+
+            transform:
+                translateY(-6px);
+
+            background:
+                white;
+
+            box-shadow:
+                0 10px 25px
+                rgba(184,79,120,0.13);
+
+        }
+
+
+        .contact-icon {
+
+            width:
+                45px;
+
+            height:
+                45px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            border-radius:
+                14px;
+
+            background:
+                var(--pink-light);
+
+            font-size:
+                21px;
+
+        }
+
+
+        .contact-button span:last-child {
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            font-weight:
+                bold;
+
+            color:
+                var(--pink-dark);
+
+        }
+
+
+        .contact-button small {
+
+            font-size:
+                11px;
+
+            color:
+                var(--text-light);
+
+            font-weight:
+                normal;
+
+        }
+
+
+        /* =====================================================
+           FINAL
+        ===================================================== */
+
+        .final {
+
+            text-align:
+                center;
+
+            padding:
+                120px 25px;
+
+        }
+
+
+        .final-card {
+
+            max-width:
+                750px;
+
+            margin:
+                auto;
+
+            background:
+                var(--pink-dark);
+
+            color:
+                white;
+
+            padding:
+                55px 35px;
+
+            border-radius:
+                50px 10px 50px 10px;
+
+            box-shadow:
+                0 20px 45px
+                rgba(184,79,120,0.22);
+
+        }
+
+
+        .final-card h2 {
+
+            font-size:
+                38px;
+
+            margin-bottom:
+                20px;
+
+        }
+
+
+        .final-card p {
+
+            color:
+                #ffeaf2;
+
+            margin-bottom:
+                8px;
+
+        }
+
+
+        .signature {
+
+            margin-top:
+                25px;
+
+            font-size:
+                18px;
+
+            color:
+                white;
+
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+
+            text-align:
+                center;
+
+            padding:
+                30px 20px;
+
+            background:
+                rgba(255,255,255,0.80);
+
+            backdrop-filter:
+                blur(10px);
+
+            color:
+                var(--text-light);
+
+            font-size:
+                13px;
+
+        }
+
+
+        footer strong {
+
+            color:
+                var(--pink-dark);
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width:900px) {
+
+            .menu {
+
+                gap:
+                    12px;
+
+            }
+
+
+            .menu a {
+
+                font-size:
+                    11px;
+
+            }
+
+
+            .hero-grid {
+
+                grid-template-columns:
+                    1fr;
+
+                text-align:
+                    center;
+
+            }
+
+
+            .hero-text {
+
+                margin:
+                    auto;
+
+            }
+
+
+            .hero-buttons {
+
+                justify-content:
+                    center;
+
+            }
+
+
+            .hero-visual {
+
+                min-height:
+                    450px;
+
+            }
+
+
+            .about-wrapper {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .about-side {
+
+                transform:
+                    none;
+
+            }
+
+
+            .skills {
+
+                grid-template-columns:
+                    1fr 1fr;
+
+            }
+
+
+            .mindset {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+        }
+
+
+        @media (max-width:600px) {
+
+            .navbar {
+
+                top:
+                    10px;
+
+                width:
+                    calc(100% - 20px);
+
+            }
+
+
+            .nav-inner {
+
+                justify-content:
+                    center;
+
+            }
+
+
+            .menu {
+
+                display:
+                    none;
+
+            }
+
+
+            .hero {
+
+                padding-top:
+                    120px;
+
+            }
+
+
+            .hero h1 {
+
+                font-size:
+                    58px;
+
+            }
+
+
+            .hero-intro {
+
+                font-size:
+                    17px;
+
+            }
+
+
+            .pink-circle {
+
+                width:
+                    300px;
+
+                height:
+                    300px;
+
+            }
+
+
+            .photo-frame {
+
+                width:
+                    250px;
+
+                height:
+                    330px;
+
+            }
+
+
+            .sticker-one {
+
+                right:
+                    0;
+
+            }
+
+
+            .sticker-two {
+
+                left:
+                    0;
+
+            }
+
+
+            .title {
+
+                font-size:
+                    34px;
+
+            }
+
+
+            .mini-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .skills {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .skill:nth-child(even) {
+
+                transform:
+                    none;
+
+            }
+
+
+            .mindset-title {
+
+                font-size:
+                    42px;
+
+                text-align:
+                    center;
+
+            }
+
+
+            .gallery {
+
+                grid-template-columns:
+                    1fr;
+
+                max-width:
+                    330px;
+
+                margin:
+                    auto;
+
+            }
+
+
+            .polaroid:nth-child(1),
+            .polaroid:nth-child(2),
+            .polaroid:nth-child(3) {
+
+                margin-top:
+                    0;
+
+            }
+
+
+            .polaroid img {
+
+                height:
+                    360px;
+
+            }
+
+
+            .contact {
+
+                padding:
+                    20px 18px 70px;
+
+            }
+
+
+            .contact-box {
+
+                padding:
+                    40px 20px;
+
+            }
+
+
+            .contact-box h2 {
+
+                font-size:
+                    31px;
+
+            }
+
+
+            .contact-button {
+
+                width:
+                    100%;
+
+            }
+
+
+            .final-card h2 {
+
+                font-size:
+                    30px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         NAVBAR
+    ===================================================== -->
+
+    <nav class="navbar">
+
+        <div class="nav-inner">
+
+            <div class="brand">
+
+                Sekar <span>♡</span>
+
+            </div>
+
+
+            <ul class="menu">
+
+                <li>
+                    <a href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#skills">
+                        Skills
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#mindset">
+                        Mindset
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#journey">
+                        Journey
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#gallery">
+                        Gallery
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <header
+        class="hero"
+        id="home"
+    >
+
+        <div class="hero-grid">
+
+
+            <div class="hero-content">
+
+                <div class="hello">
+
+                    HI, I'M SEKAR ♡
+
+                </div>
+
+
+                <h1>
+
+                    just a girl
+
+                    <span>
+                        with big dreams.
+                    </span>
+
+                </h1>
+
+
+                <div class="hero-intro">
+
+                    & little moments.
+
+                </div>
+
+
+                <p class="hero-text">
+
+                    Welcome to my little space on the internet.
+                    ˚₊‧꒰ა ☆ ໒꒱ ‧₊˚
+
+                    <br><br>
+
+                    Aku Ajeng Sekar Wangi, seseorang yang masih terus belajar,
+                    mencoba hal baru, dan menikmati setiap proses
+                    yang aku jalani.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#about"
+                        class="button button-pink"
+                    >
+                        Get to know me ♡
+                    </a>
+
+
+                    <a
+                        href="#gallery"
+                        class="button button-white"
+                    >
+                        Little moments
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOTO PROFIL -->
+
+            <div class="hero-visual">
+
+                <div class="pink-circle"></div>
+
+
+                <div class="sticker sticker-one">
+
+                    big dreams ✨
+
+                </div>
+
+
+                <div class="sticker sticker-two">
+
+                    stay soft ♡
+
+                </div>
+
+
+                <div class="photo-frame">
+
+                    <!--
+                    GANTI FOTO PROFIL DI SINI
+
+                    Contoh:
+                    src="profil.jpg"
+                    -->
+
+                    <img
+                        src="ajengprofil.jpeg"
+                        alt="Foto Profil Sekar"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         ABOUT
+    ===================================================== -->
+
+    <section
+        class="section"
+        id="about"
+    >
+
+        <div class="container">
+
+            <div class="about-wrapper">
+
+
+                <div class="about-side">
+
+                    <span class="label">
+
+                        ✿ ABOUT ME
+
+                    </span>
+
+
+                    <h3>
+
+                        little things
+                        about me.
+
+                    </h3>
+
+
+                    <p>
+
+                        Aku percaya setiap orang punya
+                        perjalanan dan cerita masing-masing.
+
+                    </p>
+
+                </div>
+
+
+                <div class="about-main">
+
+                    <p>
+
+                        Aku Ajeng Sekar Wangi, seseorang yang masih terus
+                        belajar, mencoba hal baru, dan menikmati
+                        setiap proses yang aku jalani.
+
+                    </p>
+
+
+                    <p>
+
+                        Aku percaya hidup bukan tentang siapa
+                        yang paling cepat sampai, tapi tentang
+                        bagaimana kita menikmati perjalanan dan
+                        tetap menjadi diri sendiri di sepanjang jalan.
+
+                    </p>
+
+
+                    <p>
+
+                        Aku suka menghargai hal-hal sederhana
+                        yang mungkin terlihat kecil, tetapi
+                        sebenarnya memiliki cerita dan makna
+                        tersendiri.
+
+                    </p>
+
+
+                    <div class="mini-grid">
+
+
+                        <div class="mini-card">
+
+                            <h4>
+
+                                🎧 music lover
+
+                            </h4>
+
+                            <p>
+
+                                Musik jadi salah satu hal yang
+                                selalu nemenin hari-hariku.
+
+                            </p>
+
+                        </div>
+
+
+                        <div class="mini-card">
+
+                            <h4>
+
+                                🎬 k-drama enthusiast
+
+                            </h4>
+
+                            <p>
+
+                                Suka menikmati waktu luang dengan
+                                drama Korea dan cerita menarik.
+
+                            </p>
+
+                        </div>
+
+
+                        <div class="mini-card">
+
+                            <h4>
+
+                                🌷 simple things
+
+                            </h4>
+
+                            <p>
+
+                                Suka menghargai hal-hal kecil
+                                yang punya cerita tersendiri.
+
+                            </p>
+
+                        </div>
+
+
+                        <div class="mini-card">
+
+                            <h4>
+
+                                📖 always learning
+
+                            </h4>
+
+                            <p>
+
+                                Selalu terbuka untuk belajar dan
+                                mencoba pengalaman baru.
+
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SKILLS
+    ===================================================== -->
+
+    <section
+        class="section"
+        id="skills"
+    >
+
+        <div class="container">
+
+
+            <div class="skills-intro">
+
+                <span class="label">
+
+                    ✦ WHAT I CAN DO
+
+                </span>
+
+
+                <h2 class="title">
+
+                    my skills ♡
+
+                </h2>
+
+
+                <p class="description">
+
+                    Hal-hal yang sedang terus aku pelajari,
+                    kembangkan, dan gunakan dalam keseharian.
+
+                </p>
+
+            </div>
+
+
+            <div class="skills">
+
+
+                <div class="skill">
+
+                    <div class="skill-icon">
+
+                        💻
+
+                    </div>
+
+                    <h3>
+
+                        Basic Digital Skills
+
+                    </h3>
+
+                    <p>
+
+                        Terbiasa menggunakan berbagai tools
+                        digital untuk belajar dan mengerjakan tugas.
+
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <div class="skill-icon">
+
+                        🎨
+
+                    </div>
+
+                    <h3>
+
+                        Creative & Design
+
+                    </h3>
+
+                    <p>
+
+                        Suka mengeksplorasi desain, visual,
+                        dan membuat sesuatu yang terlihat menarik.
+
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <div class="skill-icon">
+
+                        🗣️
+
+                    </div>
+
+                    <h3>
+
+                        Communication
+
+                    </h3>
+
+                    <p>
+
+                        Terus mengembangkan kemampuan berkomunikasi
+                        dan menyampaikan ide dengan lebih percaya diri.
+
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <div class="skill-icon">
+
+                        🤝
+
+                    </div>
+
+                    <h3>
+
+                        Teamwork
+
+                    </h3>
+
+                    <p>
+
+                        Bisa bekerja sama, bertukar ide,
+                        dan menghargai pendapat orang lain.
+
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <div class="skill-icon">
+
+                        ⏳
+
+                    </div>
+
+                    <h3>
+
+                        Time Management
+
+                    </h3>
+
+                    <p>
+
+                        Berusaha mengatur waktu antara tugas,
+                        aktivitas, dan waktu untuk diri sendiri.
+
+                    </p>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <div class="skill-icon">
+
+                        🧠
+
+                    </div>
+
+                    <h3>
+
+                        Problem Solving
+
+                    </h3>
+
+                    <p>
+
+                        Suka mencari cara dan solusi ketika
+                        menghadapi suatu masalah.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         MINDSET
+    ===================================================== -->
+
+    <section
+        class="section"
+        id="mindset"
+    >
+
+        <div class="container mindset">
+
+
+            <div>
+
+                <span class="label">
+
+                    ♡ MY MINDSET
+
+                </span>
+
+
+                <h2 class="mindset-title">
+
+                    grow at
+                    <span>
+                        your own pace.
+                    </span>
+
+                </h2>
+
+            </div>
+
+
+            <div class="mindset-card">
+
+                <div class="mindset-quote">
+
+                    "pelan-pelan juga
+                    tetap berarti." ♡
+
+                </div>
+
+
+                <p>
+
+                    Nggak harus selalu sempurna.
+
+                </p>
+
+
+                <p>
+
+                    Nggak harus selalu tahu semuanya.
+
+                </p>
+
+
+                <p>
+
+                    Yang penting terus berjalan, belajar dari
+                    kesalahan, dan berkembang sedikit demi sedikit.
+
+                </p>
+
+
+                <p>
+
+                    Setiap orang punya waktunya masing-masing.
+                    Jadi, nggak perlu membandingkan perjalanan
+                    kita dengan orang lain.
+
+                </p>
+
+
+                <p>
+
+                    And it's okay to grow at your own pace.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         JOURNEY
+    ===================================================== -->
+
+    <section
+        class="section"
+        id="journey"
+    >
+
+        <div class="container">
+
+
+            <div
+                style="
+                    text-align:center;
+                    margin-bottom:50px;
+                "
+            >
+
+                <span class="label">
+
+                    ⋆｡°✩ MY JOURNEY
+
+                </span>
+
+
+                <h2 class="title">
+
+                    still becoming.
+
+                </h2>
+
+
+                <p class="description">
+
+                    perjalanan kecil menuju versi diriku
+                    yang terus berkembang.
+
+                </p>
+
+            </div>
+
+
+            <div class="journey">
+
+
+                <div class="journey-item">
+
+                    <div class="journey-dot"></div>
+
+
+                    <div class="journey-card">
+
+                        <h3>
+
+                            🌷 Starting
+
+                        </h3>
+
+
+                        <p>
+
+                            Aku masih berada di awal perjalanan.
+                            Ada banyak hal yang ingin dicapai dan
+                            banyak pengalaman yang ingin dirasakan.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="journey-item">
+
+                    <div class="journey-dot"></div>
+
+
+                    <div class="journey-card">
+
+                        <h3>
+
+                            📖 Learning
+
+                        </h3>
+
+
+                        <p>
+
+                            Aku ingin terus belajar, mencoba hal
+                            baru, dan mengambil pelajaran dari
+                            setiap pengalaman yang datang.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="journey-item">
+
+                    <div class="journey-dot"></div>
+
+
+                    <div class="journey-card">
+
+                        <h3>
+
+                            ✨ Growing
+
+                        </h3>
+
+
+                        <p>
+
+                            Ada banyak versi diriku yang ingin
+                            aku temui. Mungkin belum semuanya
+                            jelas sekarang, tapi aku menikmati
+                            prosesnya.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="journey-item">
+
+                    <div class="journey-dot"></div>
+
+
+                    <div class="journey-card">
+
+                        <h3>
+
+                            ♡ Becoming
+
+                        </h3>
+
+
+                        <p>
+
+                            Maybe I don't have everything figured
+                            out yet, but I'm enjoying the process.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         GALLERY
+         3 FOTO
+    ===================================================== -->
+
+    <section
+        class="section"
+        id="gallery"
+    >
+
+        <div class="container">
+
+
+            <div class="gallery-intro">
+
+                <span class="label">
+
+                    📸 LITTLE MOMENTS
+
+                </span>
+
+
+                <h2 class="title">
+
+                    memories ♡
+
+                </h2>
+
+
+                <p class="description">
+
+                    Beberapa momen kecil yang ingin
+                    aku simpan sebagai kenangan.
+
+                </p>
+
+            </div>
+
+
+            <div class="gallery">
+
+
+                <!-- FOTO 1 -->
+
+                <div class="polaroid">
+
+                    <img
+                        src="ajeng1.jpeg"
+                        alt="Sekar moment 1"
+                    >
+
+                    <div class="caption">
+
+                        little moment ♡
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOTO 2 -->
+
+                <div class="polaroid">
+
+                    <img
+                        src="ajeng2.jpeg"
+                        alt="Sekar moment 2"
+                    >
+
+                    <div class="caption">
+
+                        another memory ✿
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOTO 3 -->
+
+                <div class="polaroid">
+
+                    <img
+                        src="ajeng3.jpeg"
+                        alt="Sekar moment 3"
+                    >
+
+                    <div class="caption">
+
+                        just a pretty day ♡
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CONTACT
+    ===================================================== -->
+
+    <section
+        class="contact"
+        id="contact"
+    >
+
+        <div class="contact-box">
+
+
+            <span class="contact-label">
+
+                ♡ LET'S CONNECT
+
+            </span>
+
+
+            <h2>
+
+                find me here ✿
+
+            </h2>
+
+
+            <p>
+
+                Kalau ingin berkenalan atau sekadar menyapa,
+                kamu bisa menemukan aku melalui:
+
+            </p>
+
+
+            <div class="contact-buttons">
+
+
+                <!-- =================================================
+                     INSTAGRAM
+
+                     GANTI:
+                     USERNAME_KAMU
+
+                     Contoh:
+                     sekar.nur
+                ================================================== -->
+
+                <a
+                    href="https://www.instagram.com/ajengsekarl?igsi=MWtzY3lraG5iNDRwNA=="
+                    target="_blank"
+                    class="contact-button"
+                >
+
+                    <span class="contact-icon">
+
+                        📷
+
+                    </span>
+
+
+                    <span>
+
+                        <small>
+                            Instagram
+                        </small>
+
+                        @ajengsekarl
+
+                    </span>
+
+                </a>
+
+
+                <!-- =================================================
+                     EMAIL
+
+                     GANTI:
+                     EMAIL_KAMU@gmail.com
+
+                     Contoh:
+                     sekar@gmail.com
+                ================================================== -->
+
+                <a
+                    href="mailto:2610631270019@student.unsika.ac.id"
+                    class="contact-button"
+                >
+
+                    <span class="contact-icon">
+
+                        💌
+
+                    </span>
+
+
+                    <span>
+
+                        <small>
+                            Email
+                        </small>
+
+                        ajengsekarwangi@student.unsika.ac.id
+
+                    </span>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FINAL
+    ===================================================== -->
+
+    <section class="final">
+
+        <div class="final-card">
+
+
+            <span style="font-size:30px;">
+
+                ₊˚⊹♡
+
+            </span>
+
+
+            <h2>
+
+                this is me.
+
+            </h2>
+
+
+            <p>
+
+                Not perfect.
+
+            </p>
+
+
+            <p>
+
+                Not always confident.
+
+            </p>
+
+
+            <p>
+
+                Still learning.
+
+            </p>
+
+
+            <p>
+
+                Still growing.
+
+            </p>
+
+
+            <p>
+
+                Still becoming.
+
+            </p>
+
+
+            <p>
+
+                and that's okay. ♡
+
+            </p>
+
+
+            <div class="signature">
+
+                — Sekar
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer>
+
+        <p>
+
+            Made with
+            <strong>♡</strong>
+            by Sekar
+
+        </p>
+
+
+        <p>
+
+            Dreams • Growth • Little Moments
+
+        </p>
+
+
+        <p>
+
+            © 2026 Sekar
+
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
